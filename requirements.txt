@@ -1,0 +1,8 @@
+spacy>=3.5.0
+google-cloud-texttospeech
+google-cloud-aiplatform
+google-generativeai
+moviepy
+requests
+python-dotenv
+playwright

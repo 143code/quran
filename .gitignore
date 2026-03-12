@@ -1,0 +1,25 @@
+# Browser automation session data (Playwright persistent profiles)
+.browser_data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+
+# Generated output and temp
+output/
+tmp/
+logs/
+*.mp4
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+.claude/
